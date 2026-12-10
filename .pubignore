@@ -13,6 +13,5 @@ build
 .gg/publish_state.json
 
 # dna_readme
-/doc/*/guides/
-/doc/*/templates/
+/doc/
 /scripts/
